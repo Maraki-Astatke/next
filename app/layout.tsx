@@ -22,15 +22,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full  bg-white antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex bg-white flex-col">
         
-        <nav>
+        <nav className="bg-white">
         <Link href="/posts">
-        posts
+        posts of the year
         </Link>
       </nav>
+
+      <img className="bg-white text-blue-500" src="/next.svg" width={100} height={100} alt="next" />
         {children}
       </body>
     
